@@ -6,9 +6,10 @@
 }
 .header{
     box-shadow: 0px 8px 5px rgba(0, 0, 0, 0.2);
-    /* position: sticky;
+    position: sticky;
     z-index: 100;
-    top: 0; */
+    top: 0;
+    background-color: white;
 }
 .icon{
     margin: auto;
@@ -28,18 +29,23 @@
     font-family:'Times New Roman', Times, serif;
     
 }
-.button{
+.button1{
     font-family:'Times New Roman', Times, serif;
     background-color: white;
     border: none;
     display: flex;
     gap: 10px;
 }
-.button i{
+.button1 i{
     color: #FEAD1C;
     font-size: 16px;
     box-shadow: 5px 5px 0px #FEAD1C;
     border-radius: 5px;
+}
+.button1:hover{
+    background-color: #E3EBF1;
+    padding: 8px;
+    border-radius: 10px;
 }
 .slaydi-1{
     margin: auto;
@@ -100,4 +106,72 @@
 .button2:hover{
     background-color: #10843F;
     border: none;
+}
+/* slaydi 2*/
+
+.slyadi-2{
+    margin: auto;
+    max-width: 1380px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.slyadi-2 h1{
+    margin-left: 90px;
+    font-family: "Bitter";
+    font-weight: 400;
+    color: #1D2F38;
+}
+.rasm-all{
+    display: flex;
+}
+.rasm3 img{
+    width: 245px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+.rasm3{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 480px;
+    padding: 20px;
+    font-family: 'Raleway', sans-serif;
+}
+
+.article-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.article-card h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #333;
+}
+.rasm-2 img{
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+.rasm-2 h1{
+    margin-left: 0px;
+    font-family: "Bitter";
+    font-weight: 100;
+    color: #1D2F38;
+    margin-bottom: 10px;
+}
+.rasm-2 p{
+    margin-left: 0px;
+    width: 580px;
+    color: #1D2F38;
+    margin-bottom: 40px;
+    font-family: "Raleway";
+}
+.video{
+    font-family: "Raleway";
+    margin-left: 80px;
 }
