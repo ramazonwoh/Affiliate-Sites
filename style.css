@@ -43,6 +43,7 @@
     border: none;
     display: flex;
     gap: 10px;
+    font-size: 20px;
 }
 .button1 i{
     color: #FEAD1C;
@@ -401,21 +402,42 @@
     font-weight: 400;
     margin-bottom: 10px;
 }
-.browse2 input{
-    padding: 10px;
-    margin-bottom: 10px;
-    margin-right: 0px;
-    border-radius: 4px;
-    border: 1px solid rgb(173, 167, 167);
+.search {
+  display: flex;               /* майдон ва тугма дар як сатр */
+  width: 400px;                /* ё max-width: 100%, барои телефон */
+  max-width: 100%;
+  border: 1px solid #aab8c2;
+  border-radius: 8px;
+  overflow: hidden;            /* бурида шудани гӯшаҳо */
+  background: #ffffff;
+  margin-bottom: 10px;
 }
-.browse2 button{
-    padding: 10px;
-    margin-left: 0px;
-    border-radius: 4px;
-    border: none;
-    background-color: #768F9C;
-    color: white;
+
+.search__input {
+  flex: 1;                     /* майдон тамоми фазои холиро мегирад */
+  height: 46px;
+  padding: 0 6px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: transparent;
 }
+
+.search__btn {
+  width: 110px;
+  height: 56px;
+  border: none;
+  background: #768d9b;         /* ранги хокистарии кабуд */
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.search__btn:hover {
+  background: #617887;         /* каме торсактар ҳангоми гузаштан бо сичқонча */
+}
+
 .browse p{
     font-family: "Raleway", sans-serif;
     margin-bottom: 5px;

@@ -15,14 +15,14 @@
     <header class="header">
         <div class="icon">
             <img src="./image.png" alt="">
-            <a href="#">Pages</a>
-            <a href="#"><i class="fa-solid fa-layer-group"></i>Categories</a>
-            <a href="#"><i class="fa-solid fa-scroll"></i>Blog</a>
-            <a href="#"><i class="fa-solid fa-arrow-rotate-right"></i>Reviews</a>
-            <a href="#"><i class="fa-solid fa-cart-shopping"></i>Buying Guides</a>
+            <a href="#Pages">Pages</a>
+            <a href="#Categories"><i class="fa-solid fa-layer-group"></i>Categories</a>
+            <a href="#Blog"><i class="fa-solid fa-scroll"></i>Blog</a>
+            <a href="#Reviews"><i class="fa-solid fa-arrow-rotate-right"></i>Reviews</a>
+            <a href="#Buying Guides"><i class="fa-solid fa-cart-shopping"></i>Buying Guides</a>
             <div class="icon-email">
         </div>
-        <button class="button1"><i class="fa-regular fa-envelope"></i>Sign up</button>
+        <a href="#Sign up" type="submit" class="button1"><i class="fa-regular fa-envelope"></i>Sign up</a>
     </div>
     </header>
 
@@ -109,7 +109,7 @@
                 <h1><i class="fa-regular fa-envelope"></i> Newsletter Signup</h1>
                 <p>Be the first to receive updates on articles, product reviews, courses, and more!</p>
                 <input type="email" placeholder="Your Email" class="input1"><br>
-                <input type="submit" value="Submit" class="input2"> Privacy Policy
+                <button type="submit" value="Submit" class="input2"> Submit</button>Privacy Policy
             </div>
         </div>
     </div>
@@ -121,7 +121,9 @@
                 <i class="fa-brands fa-facebook"></i>
                 <i class="fa-brands fa-twitter"></i>
                 <i class="fa-brands fa-instagram"></i>
-                <p>Affiliate is a Webflow template made for entrepreneurs who want a professional and polished site ready to start and grow their affiliate marketing business in any niche.</p>
+                <p>
+                    <strong class="strong"> Affiliate </strong> is a Webflow template made for entrepreneurs who want a professional and polished site ready to start and grow their affiliate marketing business in any niche.
+                </p>
             </div>
             <div class="footer2">
                 <div class="article-card">
@@ -139,10 +141,10 @@
                 </div>
                 <div class="browse">
                     <h1>Browse</h1>
-                    <div class="browse2">
-                        <input type="search">
-                        <button>Search</button>
-                    </div>
+                    <form class="search" action="#" method="get">
+                        <input type="text" name="q" class="search__input">
+                        <button type="submit" class="search__btn">Search</button>
+                    </form>
                     <p>About</p>
                     <p>Categories</p>
                     <p>Tools</p>
